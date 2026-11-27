@@ -1,5 +1,7 @@
 # 룰렛 럼블 슈터 (프로토타입)
 
+▶ **바로 플레이: https://tito-tito.github.io/rumble-shooting/**
+
 방치형 **룰렛 + 디펜스 슈팅** 아이디어 테스트용 프로토타입입니다.
 빌드 없이 `index.html` 하나로 동작합니다 (브라우저에서 열기만 하면 됨, 모바일 세로 화면 기준).
 
@@ -39,5 +41,7 @@
 
 자동 업그레이드 시뮬레이션 기준 약 18분, 웨이브 45 전후에서 첫 벽에 막힙니다.
 
-## GitHub Pages로 폰에서 테스트하기
-저장소 Settings → Pages → Branch 선택 → 저장하면 `https://<계정>.github.io/rumble-shooting/` 에서 바로 플레이할 수 있습니다.
+## 배포 (GitHub Pages)
+`.github/workflows/pages.yml`이 푸시할 때마다 자동으로 배포합니다.
+최초 1회만 저장소 **Settings → Pages → Build and deployment → Source** 를 **GitHub Actions** 로 바꿔 주세요.
+그 뒤 Actions 탭에서 "Deploy to GitHub Pages"를 다시 실행(Re-run)하거나 새로 푸시하면 위 링크에서 플레이할 수 있습니다.
